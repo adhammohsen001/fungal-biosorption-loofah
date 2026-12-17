@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exhibit build guide – fungal biosorption on loofah</title>
+<meta name="claude:search" content="Build guide for a physical university exhibition model of fungal biosorption on loofah: renders, numbered parts list with materials and dimensions, step-by-step assembly, a presentation script using detachable magnetic pollutant tokens, and notes on scientific accuracy. Dark technical-manual layout with tables and image gallery.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#16181b;--band:#1d2024;--ink:#eceae4;--mute:#a3a7ad;--line:rgba(255,255,255,.12);--straw:#d9c08e;--dye:#e0287d;--acc:#5fd0c4}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+a{color:var(--straw)}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:28px 0 0}
+h1{font:600 clamp(32px,4.4vw,50px)/1.05 "Inter Tight",sans-serif;margin:0 0 12px;letter-spacing:-.015em}
+h2{font:600 clamp(24px,2.6vw,32px)/1.1 "Inter Tight",sans-serif;margin:0 0 14px}
+h3{font:600 18px/1.3 "Inter Tight",sans-serif;margin:0 0 6px}
+p{max-width:70ch}
+.lead{font-size:18px;color:#d6d4ce;max-width:62ch}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:center;padding:20px 0 34px}
+.hero img{width:100%;border-radius:12px;display:block}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.facts div{background:var(--band);border-radius:10px;padding:12px 14px}
+.facts b{display:block;font:600 24px/1.1 "Inter Tight",sans-serif;color:var(--straw)}
+.facts span{font-size:13.5px;color:var(--mute)}
+nav.scroll{display:flex;gap:6px;padding:10px 0;border-block:1px solid var(--line);white-space:nowrap}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;padding:9px 13px;border-radius:8px;font-size:14.5px}
+nav.scroll a:hover{background:rgba(255,255,255,.07)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:5}}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+section.band{background:var(--band)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+.gal figure{margin:0}
+.gal img{width:100%;border-radius:10px;display:block;cursor:zoom-in}
+.gal figcaption{font-size:14px;color:var(--mute);margin-top:6px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 13.5px Inter,sans-serif;color:var(--mute)}
+td:first-child{font:600 15px "Inter Tight",sans-serif;color:var(--straw);white-space:nowrap}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;background:var(--bg);border-radius:10px;padding:14px 16px}
+ol.steps li::before{content:counter(s);font:600 22px/1 "Inter Tight",sans-serif;color:var(--straw);padding-top:2px}
+ol.steps p{margin:0;color:#d6d4ce}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.phases div{border-top:3px solid var(--straw);background:var(--band);border-radius:0 0 10px 10px;padding:14px 16px}
+.phases div:nth-child(2){border-color:var(--dye)}.phases div:nth-child(3){border-color:var(--acc)}
+.phases p{margin:6px 0 0;font-size:15px;color:#d6d4ce}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+ul{padding-left:20px}li{margin:4px 0}
+.warn{border-left:3px solid var(--dye);padding:10px 14px;background:rgba(224,40,125,.08);border-radius:0 8px 8px 0;max-width:80ch}
+code{background:rgba(255,255,255,.07);padding:1px 6px;border-radius:5px;font-size:14px;overflow-wrap:anywhere}
+.btn{display:inline-block;background:var(--ink);color:#15171a;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:9px;margin-top:8px}
+dialog{border:0;padding:0;background:transparent;max-width:96vw}dialog img{max-width:96vw;max-height:90vh;border-radius:10px;display:block}
+dialog::backdrop{background:rgba(0,0,0,.85)}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px}
+@media(max-width:800px){.hero,.two,.phases{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font:500 13px Inter,sans-serif}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="w">
+  <div class="hero">
+    <div>
+      <h1>A table-top exhibit that shows dead fungi pulling dyes and metals out of water</h1>
+      <p class="lead">An enlarged loofah lattice coated with heat-inactivated <i>Phanerochaete chrysosporium</i> biomass sits in a clear acrylic channel. Visitors snap magnetic pollutant tokens onto the biomass to act out biosorption, then follow it down to the cell wall.</p>
+      <a class="btn" href="index.html">Open the interactive 3D model</a>
+      <div class="facts">
+        <div><b>≈ 1064 × 384 mm</b><span>footprint, two plinth modules</span></div>
+        <div><b>3 scales</b><span>loofah network · ×200 hyphae · cell wall</span></div>
+        <div><b>~80 tokens</b><span>detachable dye and heavy-metal symbols</span></div>
+        <div><b>1 unit = 120 mm</b><span>scale of the 3D scene to the physical build</span></div>
+      </div>
+    </div>
+    <img src="renders/web/01_overview_hero.jpg" alt="Rendered overview of the exhibit: a loofah lattice inside a clear acrylic channel with a magnification dome on a side module">
+  </div>
+</header>
+<div class="w"><nav class="scroll" aria-label="Sections"><a href="#renders">Renders</a><a href="#parts">Parts list</a><a href="#assembly">Assembly</a><a href="#present">Presenting</a><a href="#science">Scientific accuracy</a><a href="#files">Files</a></nav></div>
+
+<section id="renders"><div class="w">
+  <h2>Renders</h2>
+  <p>Rendered from the 3D scene at 2400 × 1500 px. Select an image to enlarge it.</p>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section id="parts" class="band"><div class="w">
+  <h2>Parts list</h2>
+  <p>The part numbers match the exploded view. Dimensions are in millimetres (L × W × H) unless stated.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>No.</th><th>Part</th><th>Material</th><th>Dimensions</th><th>Qty</th><th>Notes</th></tr></thead><tbody id="pl"></tbody></table></div>
+</div></section>
+
+<section id="assembly"><div class="w">
+  <h2>Assembly, in 12 steps</h2>
+  <p>Allow about two weekends plus print time. Steps 1–4 (the lattice) are the long part, so start printing first.</p>
+  <ol class="steps" id="as"></ol>
+</div></section>
+
+<section id="present" class="band"><div class="w">
+  <h2>Presenting it: a 3-minute token demonstration</h2>
+  <p>Use the same three phases as the 3D model, and keep the tablet with the model next to the exhibit.</p>
+  <div class="phases">
+    <div><h3>Before</h3><p>All tokens lie on the channel floor on the inlet side. Say: “This is dye- and metal-contaminated water arriving at the loofah. The white coating is dead fungal biomass, our sorbent.”</p></div>
+    <div><h3>During</h3><p>Move tokens through the lattice and snap them onto biomass sites, filling the upstream section first. Point to the dome: “On the hyphal surface…”, then the cell-wall model: “…carboxyl and phosphate groups hold the metal ions, while amine and hydroxyl groups hold the dye.”</p></div>
+    <div><h3>After</h3><p>Leave about 1 token in 6 on the outlet floor. Say: “Far fewer pollutants leave, but not zero. They are concentrated on the biomass, not destroyed. When every site is full, removal stops, so the biomass is regenerated or replaced.”</p></div>
+  </div>
+  <p class="warn"><b>Tell visitors:</b> the magnets only hold the tokens in place for display. Real binding is chemical (ion exchange, complexation, electrostatic attraction, hydrogen bonding), and dissolved metal ions are not pulled in by magnetism.</p>
+</div></section>
+
+<section id="science"><div class="w">
+  <h2>What the model claims, and what it does not</h2>
+  <div class="two">
+    <div><h3>Shown as true</h3><ul>
+      <li>The loofah (<i>Luffa cylindrica</i>) is a porous, interconnected lignocellulosic fibre network used only as an inert support.</li>
+      <li>The fungus is immobilized on the fibres (in practice, by growing it on the loofah) and then heat-inactivated. The biomass on the fibres is dead.</li>
+      <li>Removal is by <b>biosorption</b>: passive binding to cell-wall functional groups (carboxyl, phosphate, amine, hydroxyl) of chitin, β-glucans and glycoproteins.</li>
+      <li>Metal cations bind by ion exchange (releasing H⁺ or light metal ions) and complexation. Dyes bind mainly by electrostatic attraction and hydrogen bonding.</li>
+      <li>Binding depends on pH and on the charge of the dye.</li>
+      <li>Heavy metals are captured and concentrated, never degraded. They can be desorbed (for example with a dilute acid) to regenerate the biomass.</li>
+      <li>Sites saturate. The binding zone moves downstream, and removal falls once it reaches the outlet (breakthrough).</li>
+    </ul></div>
+    <div><h3>Deliberately not claimed</h3><ul>
+      <li>No bioaccumulation: dead cells do not take pollutants inside, so the membrane is labelled “no transport into the cell”.</li>
+      <li>No enzymatic dye breakdown. Living <i>P. chrysosporium</i> can degrade dyes with lignin peroxidase and manganese peroxidase, but heat-inactivated biomass does not.</li>
+      <li>Particles are symbols: pink lozenges stand for dye molecules and chrome spheres for metal ions. Their shapes are not molecular structures.</li>
+      <li>Nothing is to scale. Hyphae (a few µm across) and the functional groups are hugely enlarged.</li>
+      <li>The removal percentage in the 3D model is a count of animated tokens, not experimental data. Quote your own lab results on the poster.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="files" class="band"><div class="w">
+  <h2>Files</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
+    <tr><td>index.html + app.js</td><td>Interactive Three.js scene (open in a browser). Views: Overview, Close-up ×200, Cell wall, Exhibit build. Phases: Before / During / After, with a timeline, labels and a cutaway toggle. Keys 1–4 switch views, Space plays.</td></tr>
+    <tr><td>model/overview_exhibit.glb</td><td>The full exhibit scene: loofah lattice, biomass, channel, plinths, dome and tokens. Opens in Blender (File › Import › glTF 2.0) with materials and named parts.</td></tr>
+    <tr><td>model/closeup_hyphae.glb</td><td>The ×200 fibre with its dead-hyphae mat and binding sites.</td></tr>
+    <tr><td>model/cellwall_cutaway.glb</td><td>The cell-wall cutaway with its layers and functional-group pegs.</td></tr>
+    <tr><td>print/loofah_lattice_section_A/B/C.stl</td><td>Print-ready lattice sections, about 245 × 245 × 107 mm each, in millimetres with the Z axis up. Repair and check in your slicer before printing.</td></tr>
+    <tr><td>renders/*.png</td><td>Seven 2400 × 1500 renders: overview, before, after, loofah network, biomass close-up, cell wall and exploded view.</td></tr>
+  </tbody></table></div>
+</div></section>
+<footer class="w">Educational demonstration model. Not a treatment device. Scene scale: 1 unit = 120 mm.</footer>
+<dialog id="dlg"><img id="dimg" alt=""></dialog>
+<script>
+{
+const R=[['01_overview_hero','Overview: the exhibit during biosorption'],['02_overview_before','Before: contaminated water at the inlet'],['03_overview_after','After: pollutants held on the biomass'],['04_closeup_loofah_network','Loofah fibre network with dead fungal biomass'],['05_closeup_fungal_biomass','Close-up ×200: dead hyphae on a fibre'],['06_cellwall_biosorption_mechanism','Cell wall: functional groups and binding'],['07_exploded_view','Exploded view of the exhibit build']];
+document.getElementById('gal').innerHTML=R.map(([f,c])=>`<figure><img loading="lazy" src="renders/web/${f}.jpg" alt="${c}"><figcaption>${c}</figcaption></figure>`).join('');
+const P=[
+['1','Main plinth','18 mm birch plywood frame, 6 mm MDF top, matte charcoal paint','828 × 384 × 48','1','Front edge has a 10 × 4 mm groove for the LED strip.'],
+['2','Side module plinth','Same as 1','228 × 384 × 48','1','Joined to 1 with two M6 connector bolts, and splits for transport.'],
+['3','Channel base plate','Clear cast acrylic, 6 mm','732 × 300','1','Edges flame- or diamond-polished.'],
+['4','Channel walls (rear fixed, front removable)','Clear cast acrylic, 5 mm','732 × 300','2','Rear wall carries the gradient film (18). Front wall slides in printed U-rails so presenters can reach in.'],
+['5','Perforated end frames (inlet, outlet)','Clear acrylic, 6 mm, laser-cut','288 × 294, 25 × Ø31 holes','2','Show that water passes through. Bonded to 3 and 4 with acrylic cement.'],
+['6A–6C','Enlarged loofah lattice sections','PETG or PLA, matte natural or beige (resin also works)','Ø240 × 104 each (312 total)','3','From the STL files. Overall about 3× a real loofah, with fibres thickened to ≥ 2.6 mm for printing. Use tree supports.'],
+['7','Lattice cradles','PLA, grey','252 × 19 × 100','2','Saddles that hold the lattice 6 mm above the base.'],
+['8','Biomass coating','Lightweight air-dry clay or modelling paste, tinted cream-beige, plus cotton flock','Covers about 40% of struts','≈ 250 g','Matte, slightly lumpy. It stands for the heat-inactivated mycelium.'],
+['9','Binding-site magnets','N52 neodymium discs','Ø6 × 3','60','Set in drilled pockets under the coating, all with the same pole facing out.'],
+['10','Heavy-metal tokens','Chrome steel ball bearings','Ø10','40','Magnetic by nature. Each one is a symbol for a metal ion.'],
+['11','Dye tokens','Magenta resin or PLA lozenges with an embedded steel disc','14 × 10 × 6 (disc Ø6 × 1)','40','Steel discs, not magnets, so the tokens do not clump together.'],
+['12','Token tray','PLA, two compartments','150 × 60 × 10','1','Sits on the side module.'],
+['13','×200 magnification dome','Acrylic hemisphere + printed pedestal; insert of a Ø30 printed fibre wrapped with cotton or 1.75 mm white filament as hyphae','Dome Ø150, pedestal Ø158 × 60','1','4 small magnets in the fibre, with mini tokens (Ø4 steel balls).'],
+['14','Hand-held cell-wall cutaway','PLA in 5 colours, nested layers','Ø90 × 200','1','Coloured pegs mark the groups: carboxyl (coral) and phosphate (amber) have cups for steel balls; amine (blue) and hydroxyl (teal) have slots for dye tokens.'],
+['15','Title plaque','3 mm acrylic, UV-printed or vinyl','336 × 72, tilted 30°','1','Add a second plaque with a QR code linking to the interactive model.'],
+['16','LED strip','5 V warm-white COB strip + USB power bank','1 m','1','Lights the front edge. Works for a full day on a 10 000 mAh bank.'],
+['17','Real loofah sample','Natural loofah slice in an acrylic cube','100 cube','1','Lets visitors compare the real material with the enlarged model.'],
+['18','Gradient film','Printed transparency film','720 × 290','1','Magenta-amber at the inlet fading to clear at the outlet, standing in for water colour.']];
+document.getElementById('pl').innerHTML=P.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+const A=[
+['Print the lattice','Print sections A, B and C from the STL files standing on their cut faces (Z up): 0.2 mm layers, 3 walls, tree supports. Inspect each one and remove supports carefully. Spray with filler primer.'],
+['Colour the fibres','Base-coat in straw beige (satin), then dry-brush a lighter cream along the struts for a fibrous look. Optionally glue thin strips of real loofah onto the outer surface.'],
+['Fit the magnets','Mark about 60 sites, mostly on struts that face the viewer and more of them in section A (upstream). Drill 6.2 × 3.2 mm pockets and glue in the N52 discs with epoxy, all with the same pole outward. Test that each one holds a Ø10 ball.'],
+['Coat with biomass','Dab the tinted clay onto about 40% of the struts, covering the magnets with ≤ 1 mm so they still grip. While it is wet, press in cotton flock to suggest hyphae. Seal with matte varnish.'],
+['Build the plinths','Make both plinth boxes, paint them matte charcoal, route the LED groove and fit the strip (16) with its USB lead to a hidden power bank.'],
+['Make the channel','Bond the base (3), rear wall (4) and end frames (5) with acrylic cement on a square jig. Apply the gradient film (18) inside the rear wall. Glue the printed U-rails for the removable front wall.'],
+['Seat the lattice','Fix the cradles (7) to the base. Lay sections A → B → C with 2 mm gaps. A dot of museum putty under each section stops it rolling.'],
+['Assemble the dome module','Build the printed fibre insert, wrap it with hyphae thread and set in 4 magnets. Glue the insert to the pedestal and place the acrylic dome over it.'],
+['Print the cell-wall cutaway','Print the 5 nested layers (cytoplasm, membrane, chitin, β-glucan, outer glycoprotein) in their colours and glue them in a stepped cutaway. Insert the coloured pegs with cups or slots.'],
+['Make the tokens','Print or cast 40 dye lozenges with steel discs embedded, and count out 40 steel balls. Put everything in the tray (12).'],
+['Add plaques','Mount the title plaque (15) and the QR plaque, and place the real loofah cube (17).'],
+['Test and pack','Check that every site holds its token and that the front wall slides freely. For transport, pack the plinths, channel and lattice separately and put the tokens in a zip bag.']];
+document.getElementById('as').innerHTML=A.map(([t,d])=>`<li><div><h3>${t}</h3><p>${d}</p></div></li>`).join('');
+const dlg=document.getElementById('dlg'),di=document.getElementById('dimg');
+document.getElementById('gal').addEventListener('click',e=>{if(e.target.tagName==='IMG'){di.src=e.target.src;di.alt=e.target.alt;dlg.showModal()}});
+dlg.addEventListener('click',()=>dlg.close());
+addEventListener('claude:export',e=>e.detail.setRows('#pl',P.map(r=>({No:r[0],Part:r[1],Material:r[2],Dimensions:r[3],Qty:r[4],Notes:r[5]}))));
+}
+</script>
+</body>
+</html>
